@@ -1,0 +1,495 @@
+/* =========================================
+   ESTILOS GLOBALES (Modo oscuro Rockstar)
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: #fcaf17;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* =========================================
+   CABECERA Y MENÚ DE NAVEGACIÓN
+   ========================================= */
+.header {
+    background-color: #000000;
+    border-bottom: 1px solid #262626;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+}
+
+.logo-img {
+    display: block;
+    height: 36px;
+    width: auto;
+}
+
+.footer-marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-texto {
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: #cccccc;
+    font-size: 15px;
+    font-weight: bold;
+    padding-bottom: 4px;
+}
+
+.nav a:hover,
+.nav a.activo {
+    color: #fcaf17;
+    border-bottom: 2px solid #fcaf17;
+}
+
+/* =========================================
+   CONTENIDO PRINCIPAL Y SECCIÓN HERO
+   ========================================= */
+.main-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.hero {
+    text-align: center;
+    padding-bottom: 60px;
+    border-bottom: 1px solid #262626;
+}
+
+.subtitulo-dorado {
+    color: #fcaf17;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.texto-dorado {
+    color: #fcaf17;
+}
+
+.descripcion-hero {
+    max-width: 780px;
+    margin: 0 auto 30px auto;
+    color: #cccccc;
+    font-size: 16px;
+}
+
+/* Botones de acceso directo */
+.botones-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.button {
+    background-color: #fcaf17;
+    color: #000000;
+    font-weight: bold;
+    padding: 12px 22px;
+    border-radius: 5px;
+    border: 2px solid #fcaf17;
+}
+
+.button:hover {
+    background-color: #e09600;
+    border-color: #e09600;
+    color: #000000;
+}
+
+.button-secundario {
+    background-color: transparent;
+    color: #fcaf17;
+    font-weight: bold;
+    padding: 12px 22px;
+    border-radius: 5px;
+    border: 2px solid #fcaf17;
+}
+
+.button-secundario:hover {
+    background-color: #fcaf17;
+    color: #000000;
+}
+
+.enlace-simple {
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 15px;
+    text-decoration: underline;
+}
+
+.enlace-simple:hover {
+    color: #fcaf17;
+}
+
+/* Imagen destacada con <figure> y <figcaption> */
+.imagen-destacada {
+    margin: 0 auto;
+    max-width: 960px;
+}
+
+.imagen-destacada img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #333333;
+    display: block;
+}
+
+.imagen-destacada figcaption {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #999999;
+    font-style: italic;
+}
+
+/* =========================================
+   SECCIÓN FILOSOFÍA
+   ========================================= */
+.filosofia {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.filosofia h2 {
+    font-size: 32px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   PIE DE PÁGINA (FOOTER)
+   ========================================= */
+.footer {
+    background-color: #000000;
+    border-top: 1px solid #262626;
+    padding: 40px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: #999999;
+    font-size: 14px;
+}
+
+.footer-info p {
+    margin-bottom: 10px;
+    color: #cccccc;
+}
+
+.footer h3 {
+    color: #fcaf17;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer li {
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #cccccc;
+}
+
+.footer a:hover {
+    color: #fcaf17;
+}
+
+/* =========================================
+   PÁGINA DE SAGAS (serveis.html)
+   ========================================= */
+.cabecera-pagina {
+    text-align: center;
+    padding-bottom: 45px;
+    border-bottom: 1px solid #262626;
+    margin-bottom: 45px;
+}
+
+.cabecera-pagina h1 {
+    font-size: 42px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.lista-sagas {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.tarjeta-saga {
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 10px;
+    padding: 35px;
+}
+
+.tarjeta-saga:hover {
+    border-color: #fcaf17;
+}
+
+.logo-saga {
+    background-color: #f5f5f5;
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.logo-saga img {
+    display: block;
+}
+
+.etiqueta-fecha {
+    color: #fcaf17;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.tarjeta-saga h2 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.tarjeta-saga p {
+    color: #cccccc;
+    font-size: 16px;
+}
+
+/* =========================================
+   PÁGINA DE HISTORIA (sobreNosaltres.html)
+   ========================================= */
+.cronologia h2,
+.tabla-seccion h2,
+.sede-central h2 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.hito {
+    background-color: #141414;
+    border-left: 4px solid #fcaf17;
+    border-top: 1px solid #262626;
+    border-right: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+    border-radius: 6px;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+}
+
+.hito h2,
+.hito h3 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.hito p {
+    color: #cccccc;
+}
+
+.tabla-seccion {
+    margin-top: 50px;
+}
+
+.tabla-rockstar {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #141414;
+    border: 1px solid #262626;
+}
+
+.tabla-rockstar th {
+    background-color: #fcaf17;
+    color: #000000;
+    text-align: left;
+    padding: 14px 16px;
+    font-size: 14px;
+    border: 1px solid #262626;
+}
+
+.tabla-rockstar td {
+    padding: 14px 16px;
+    color: #cccccc;
+    border: 1px solid #262626;
+}
+
+.tabla-rockstar tr:hover td {
+    background-color: #1c1c1c;
+    color: #ffffff;
+}
+
+/* =========================================
+   PÁGINA DE CONTACTO (contacte.html)
+   ========================================= */
+.seccion-formulario {
+    max-width: 720px;
+    margin: 0 auto 60px auto;
+}
+
+.formulario-rockstar fieldset {
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 10px;
+    padding: 35px;
+}
+
+.formulario-rockstar legend {
+    color: #fcaf17;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.campo-form {
+    margin-bottom: 20px;
+}
+
+.campo-form label {
+    display: block;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    border: 1px solid #333333;
+    border-radius: 5px;
+    padding: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: #fcaf17;
+}
+
+.campo-grupo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.opciones-inline {
+    margin-bottom: 22px;
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.opciones-inline label {
+    margin-right: 20px;
+}
+
+.botones-form {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.sede-central {
+    text-align: center;
+    padding-top: 45px;
+    border-top: 1px solid #262626;
+}
+
+.sede-central p {
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+.sede-central iframe {
+    border-radius: 10px;
+    border: 1px solid #333333;
+}
+
+/* Vídeo tráiler en Historia */
+.video-trailer {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.video-trailer iframe {
+    width: 100%;
+    max-width: 720px;
+    height: 405px;
+    border-radius: 8px;
+    border: 1px solid #333333;
+}
+
+.video-trailer figcaption {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #999999;
+    font-style: italic;
+}

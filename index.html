@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Sitio web oficial de Rockstar Games: descubre las experiencias que ofrecemos, nuestra historia y ponte en contacto con nosotros.">
+    <title>Rockstar Games - Inicio</title>
+    <link rel="icon" href="media/icons8RockstarGames.png" type="image/png" sizes="16x16 32x32">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Cabecera común con logotipo y navegación principal -->
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Inicio de Rockstar Games">
+            <img src="media/Rockstar_Games_Logo.svg.webp" alt="Logotipo oficial de Rockstar Games" class="logo-img" width="38" height="35">
+            <strong class="logo-texto">ROCKSTAR GAMES</strong>
+        </a>
+
+        <nav aria-label="Navegación principal">
+            <ul class="nav">
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="sagas.html">Sagas</a></li>
+                <li><a href="sobreNosaltres.html">Historia</a></li>
+                <li><a href="contacte.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de la página de inicio -->
+    <main class="main-content">
+
+        <!-- Sección Hero -->
+        <section class="hero">
+            <p class="subtitulo-dorado">DESDE <time datetime="1998">1998</time> &middot; NUEVA YORK</p>
+            <h1>ROCKSTAR <strong class="texto-dorado">GAMES</strong></h1>
+            <p class="descripcion-hero">
+                En Rockstar Games creamos experiencias interactivas que desafían las convenciones y rompen los límites del entretenimiento. Detrás de mundos como <em>Grand Theft Auto</em>, <em>Red Dead Redemption</em> y <em>Max Payne</em>, nos mueve una obsesión constante por el detalle, la narrativa cinematográfica y la libertad absoluta del jugador. No diseñamos simplemente videojuegos: construimos universos vivos, complejos e inolvidables pensados para sumergirte de lleno en ellos. Bienvenidos a nuestro espacio oficial.
+            </p>
+
+            <!-- Enlaces de acceso rápido -->
+            <nav class="botones-hero" aria-label="Accesos directos">
+                <a href="sagas.html" class="button">Descubre las experiencias que ofrecemos.</a>
+                <a href="sobreNosaltres.html" class="button-secundario">Conoce nuestra historia.</a>
+                <a href="contacte.html" class="enlace-simple">Ponte en contacto con nosotros.</a>
+            </nav>
+
+            <!-- Imagen principal -->
+            <figure class="imagen-destacada">
+                <img src="media/vice-city-hero.png" alt="Atardecer de neón sobre el horizonte de rascacielos, el mar y palmeras en Vice City">
+                <figcaption>Universo Vice City &mdash; Uno de nuestros escenarios más emblemáticos.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Sección Filosofía (del prototipo de Figma) -->
+        <section class="filosofia">
+            <p class="subtitulo-dorado">NUESTRA FILOSOFÍA</p>
+            <h2>NO SEGUIMOS LAS REGLAS DEL JUEGO. <strong class="texto-dorado">LAS ESCRIBIMOS.</strong></h2>
+        </section>
+
+    </main>
+
+    <!-- Pie de página común con microdatos Schema.org -->
+    <footer class="footer" itemscope itemtype="http://schema.org/Organization">
+        <div class="footer-info">
+            <p>
+                <img src="media/Rockstar_Games_Logo.svg.webp" alt="Logotipo oficial de Rockstar Games" itemprop="name" class="logo-img" width="38" height="35">
+            </p>
+            <p>&copy; 2026 Rockstar Games, Inc.</p>
+        </div>
+
+        <nav class="footer-enlaces" aria-label="Enlaces de exploración">
+            <h3>EXPLORAR</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sagas.html">Sagas</a></li>
+                <li><a href="sobreNosaltres.html">Historia</a></li>
+                <li><a href="contacte.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <nav class="footer-legal" aria-label="Enlaces legales">
+            <h3>LEGAL</h3>
+            <ul>
+                <li><a href="privacidad.html">Política de Privacidad</a></li>
+                <li><a href="terminos.html">Términos de uso</a></li>
+                <li><a href="cookies.html">Cookies</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>

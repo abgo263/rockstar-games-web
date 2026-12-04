@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Ponte en contacto con el equipo de Rockstar Games para soporte técnico, prensa o suscripción a novedades.">
+    <title>Rockstar Games - Contacto</title>
+    <link rel="icon" href="media/icons8RockstarGames.png" type="image/png" sizes="16x16 32x32">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Cabecera común -->
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Inicio de Rockstar Games">
+            <img src="media/Rockstar_Games_Logo.svg.webp" alt="Logotipo oficial de Rockstar Games" class="logo-img" width="38" height="35">
+            <strong class="logo-texto">ROCKSTAR GAMES</strong>
+        </a>
+
+        <nav aria-label="Navegación principal">
+            <ul class="nav">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sagas.html">Sagas</a></li>
+                <li><a href="sobreNosaltres.html">Historia</a></li>
+                <li><a href="contacte.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de Contacto -->
+    <main class="main-content">
+
+        <section class="cabecera-pagina">
+            <p class="subtitulo-dorado">COMUNICACIÓN OFICIAL</p>
+            <h1>Ponte en <strong class="texto-dorado">contacto</strong></h1>
+            <p class="descripcion-hero">
+                ¿Tienes alguna consulta sobre nuestros títulos, soporte de cuenta o prensa? Completa el siguiente formulario y nuestro equipo se pondrá en contacto contigo lo antes posible.
+            </p>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section class="seccion-formulario" aria-label="Formulario de contacto">
+            <form action="contacte.html" method="GET" class="formulario-rockstar">
+                <fieldset>
+                    <legend>Datos del jugador y consulta</legend>
+
+                    <p class="campo-form">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre" maxlength="50" required>
+                    </p>
+
+                    <p class="campo-form">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" placeholder="jugador@ejemplo.com" required>
+                    </p>
+
+                    <p class="campo-form">
+                        <label for="usuario-sc">Usuario de Social Club (opcional):</label>
+                        <input type="text" id="usuario-sc" name="usuario-sc" placeholder="Tu alias en Rockstar Social Club" maxlength="20">
+                    </p>
+
+                    <p class="campo-form">
+                        <label for="motivo">Motivo de la consulta:</label>
+                        <select id="motivo" name="motivo">
+                            <option value="soporte">Soporte técnico y cuentas</option>
+                            <option value="juegos">Información sobre videojuegos</option>
+                            <option value="prensa">Prensa y medios</option>
+                            <option value="sugerencia">Sugerencias de la comunidad</option>
+                        </select>
+                    </p>
+
+                    <p class="campo-grupo">Plataforma habitual:</p>
+                    <p class="opciones-inline">
+                        <input type="radio" id="plat-pc" name="plataforma" value="pc" required>
+                        <label for="plat-pc">PC</label>
+
+                        <input type="radio" id="plat-ps" name="plataforma" value="playstation" required>
+                        <label for="plat-ps">PlayStation</label>
+
+                        <input type="radio" id="plat-xbox" name="plataforma" value="xbox" required>
+                        <label for="plat-xbox">Xbox</label>
+                    </p>
+
+                    <p class="campo-form">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" cols="50" placeholder="Describe detalladamente tu consulta..." required></textarea>
+                    </p>
+
+                    <p class="opciones-inline">
+                        <input type="checkbox" id="boletin" name="boletin">
+                        <label for="boletin">Deseo recibir novedades oficiales sobre Grand Theft Auto VI y futuros lanzamientos.</label>
+                    </p>
+
+                    <p class="botones-form">
+                        <input type="submit" value="Enviar mensaje" class="button">
+                        <input type="reset" value="Limpiar formulario" class="button-secundario">
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- Sede central y iFrame con mapa -->
+        <section class="sede-central" aria-label="Sede central de Rockstar Games">
+            <h2>Sede central &mdash; <strong class="texto-dorado">Nueva York</strong></h2>
+            <p>622 Broadway, New York, NY 10012, Estados Unidos</p>
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-74.0005%2C40.7235%2C-73.9915%2C40.7285&amp;layer=mapnik"
+                width="600"
+                height="300"
+                title="Mapa de ubicación de la sede de Rockstar Games en Broadway, Nueva York">
+            </iframe>
+        </section>
+
+    </main>
+
+    <!-- Pie de página común -->
+    <footer class="footer" itemscope itemtype="http://schema.org/Organization">
+        <div class="footer-info">
+            <p>
+                <img src="media/Rockstar_Games_Logo.svg.webp" alt="Logotipo oficial de Rockstar Games" itemprop="name" class="logo-img" width="38" height="35">
+            </p>
+            <p>&copy; 2026 Rockstar Games, Inc.</p>
+        </div>
+
+        <nav class="footer-enlaces" aria-label="Enlaces de exploración">
+            <h3>EXPLORAR</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sagas.html">Sagas</a></li>
+                <li><a href="sobreNosaltres.html">Historia</a></li>
+                <li><a href="contacte.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <nav class="footer-legal" aria-label="Enlaces legales">
+            <h3>LEGAL</h3>
+            <ul>
+                <li><a href="privacidad.html">Política de Privacidad</a></li>
+                <li><a href="terminos.html">Términos de uso</a></li>
+                <li><a href="cookies.html">Cookies</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
